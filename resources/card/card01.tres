@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://dsvlfd76055e1"]
+
+[ext_resource type="Script" uid="uid://7bebbwfli4ls" path="res://scripts/card_data.gd" id="1_b73nb"]
+
+[resource]
+script = ExtResource("1_b73nb")
+damage = 5
+sprite_path = "res://assets/card/Strike_R.png"
+metadata/_custom_type_script = "uid://7bebbwfli4ls"

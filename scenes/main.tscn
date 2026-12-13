@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://fkqkpb20dqa6"]
+
+[ext_resource type="Script" uid="uid://bbg3nugmilog7" path="res://scripts/main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dewqmgwypa5s5" path="res://scenes/enemy.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://daqhyfmak1xd3" path="res://scenes/player.tscn" id="3_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=1775521846 node_paths=PackedStringArray("h_box_container")]
+script = ExtResource("1_h2yge")
+h_box_container = NodePath("Control/HBoxContainer")
+
+[node name="Enemy" parent="." unique_id=399039950 instance=ExtResource("1_ig7tw")]
+position = Vector2(325, 224)
+
+[node name="Enemy2" parent="." unique_id=1954476550 instance=ExtResource("1_ig7tw")]
+position = Vector2(797, 229)
+
+[node name="Enemy3" parent="." unique_id=464934299 instance=ExtResource("1_ig7tw")]
+position = Vector2(602, 255)
+
+[node name="Enemy4" parent="." unique_id=1161115052 instance=ExtResource("1_ig7tw")]
+position = Vector2(566, 88)
+
+[node name="Player" parent="." unique_id=1662162683 instance=ExtResource("3_h2yge")]
+unique_name_in_owner = true
+
+[node name="Control" type="Control" parent="." unique_id=587917637]
+custom_minimum_size = Vector2(80, 80)
+custom_maximum_size = Vector2(100, 100)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control" unique_id=1727278034]
+layout_mode = 0
+offset_left = 348.0
+offset_top = 356.0
+offset_right = 844.0
+offset_bottom = 754.0
+theme_override_constants/separation = 200

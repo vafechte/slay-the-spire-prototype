@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cnv7j8jujf38y"]
+
+[ext_resource type="Script" uid="uid://dxqjyj35toukn" path="res://scripts/card.gd" id="1_rjlel"]
+
+[node name="Card" type="Control" unique_id=675048978 groups=["Card"]]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_rjlel")
+
+[node name="Button" type="Button" parent="." unique_id=667420927]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_up" from="Button" to="." method="_on_button_button_up"]

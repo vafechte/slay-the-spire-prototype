@@ -10,6 +10,14 @@ func _ready() -> void:
 	BattleManager.register_enemy(self)
 	selected.connect(BattleManager.enemy_selected)
 
+func update() -> int:
+	print("Enemy is processing")
+
+	await get_tree().create_timer(1.5).timeout
+
+	return 5
+
+
 func take_damage(damage: int):
 	var new_hp = hp - damage
 	

@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://daqhyfmak1xd3"]
 
 [ext_resource type="Script" uid="uid://blakl7h5020ss" path="res://scripts/player.gd" id="1_4flbx"]
+[ext_resource type="Texture2D" uid="uid://827kis7et88d" path="res://icon.svg" id="2_g2els"]
 
 [node name="Player" type="Node2D" unique_id=1662162683 groups=["Player"]]
 script = ExtResource("1_4flbx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1427687053]
+modulate = Color(0.76862746, 0.2901961, 1, 1)
+texture = ExtResource("2_g2els")

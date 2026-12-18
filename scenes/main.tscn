@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://daqhyfmak1xd3" path="res://scenes/player.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dewqmgwypa5s5" path="res://scenes/enemy.tscn" id="3_sugp2"]
 [ext_resource type="Script" uid="uid://d23x6af2550ch" path="res://scripts/enemy_manager.gd" id="4_jyhfs"]
+[ext_resource type="Script" uid="uid://cemttjv4j74k" path="res://scripts/end_button.gd" id="4_tbgi4"]
 
 [node name="Main" type="Node2D" unique_id=1775521846 node_paths=PackedStringArray("h_box_container")]
 script = ExtResource("1_h2yge")
@@ -51,8 +52,10 @@ offset_right = 873.0
 offset_bottom = 521.0
 theme_override_font_sizes/font_size = 30
 text = "end"
+script = ExtResource("4_tbgi4")
 
 [node name="EnemyManager" type="Node2D" parent="." unique_id=271404772]
 script = ExtResource("4_jyhfs")
 
 [connection signal="pressed" from="EndButton" to="EnemyManager" method="_on_end_button_pressed"]
+[connection signal="finished" from="EnemyManager" to="EndButton" method="_on_enemy_manager_finished"]
